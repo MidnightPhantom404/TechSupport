@@ -1,0 +1,14 @@
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\bin\Debug\net8.0\TechSupport.exe
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\bin\Debug\net8.0\TechSupport.deps.json
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\bin\Debug\net8.0\TechSupport.runtimeconfig.json
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\bin\Debug\net8.0\TechSupport.dll
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\bin\Debug\net8.0\TechSupport.pdb
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.AssemblyInfoInputs.cache
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.AssemblyInfo.cs
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.csproj.CoreCompileInputs.cache
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.dll
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\refint\TechSupport.dll
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.pdb
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\TechSupport.genruntimeconfig.cache
+C:\Users\Пользователь\CProjects\TechSupport\TechSupport\obj\Debug\net8.0\ref\TechSupport.dll
